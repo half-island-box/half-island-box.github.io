@@ -4,13 +4,15 @@
     "description": "personal notes focused on learning infrastructure about llm training & inference & reinforce learning",
     "language": "",
     "stars": 4,
-    "url": "https://github.com/half-island-box/AI-Infra-Note"
+    "url": "https://github.com/half-island-box/AI-Infra-Note",
+    "homepage": "https://half-island-box.github.io/AI-Infra-Note/"
   },
   {
     "name": "AGT",
     "description": "A convenient local bridge and orchestrator for AI coding-agent CLIs on all of your machine",
     "language": "Python",
     "stars": 1,
-    "url": "https://github.com/half-island-box/AGT"
+    "url": "https://github.com/half-island-box/AGT",
+    "homepage": ""
   }
 ]
