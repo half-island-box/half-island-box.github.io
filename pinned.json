@@ -1,0 +1,9 @@
+[
+  {
+    "name": "agent-team",
+    "description": "AGT — Multi-Agent Bridge: VS Code client for local multi-agent runtimes, daemons, and SOP/Goal orchestration.",
+    "language": "TypeScript",
+    "stars": 0,
+    "url": "https://github.com/half-island-box/agent-team"
+  }
+]
