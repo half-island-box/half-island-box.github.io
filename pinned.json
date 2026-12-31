@@ -1,9 +1,23 @@
 [
   {
-    "name": "agent-team",
-    "description": "AGT — Multi-Agent Bridge: VS Code client for local multi-agent runtimes, daemons, and SOP/Goal orchestration.",
-    "language": "TypeScript",
-    "stars": 0,
-    "url": "https://github.com/half-island-box/agent-team"
+    "name": "AI-Infra-Note",
+    "description": "",
+    "language": "",
+    "stars": 4,
+    "url": "https://github.com/half-island-box/AI-Infra-Note"
+  },
+  {
+    "name": "AGT",
+    "description": "A convenient local bridge and orchestrator for AI coding-agent CLIs on all of your machine",
+    "language": "Python",
+    "stars": 1,
+    "url": "https://github.com/half-island-box/AGT"
+  },
+  {
+    "name": "Infra-Learn-Code",
+    "description": "",
+    "language": "Python",
+    "stars": 1,
+    "url": "https://github.com/half-island-box/Infra-Learn-Code"
   }
 ]
